@@ -20,11 +20,11 @@
       },
       "Microsoft.Build.Utilities.Core": {
         "type": "Direct",
-        "requested": "[18.12.2, )",
-        "resolved": "18.12.2",
-        "contentHash": "xaXBe2bF2zpWXoupmplgFFPorBNvuDsUZQdAGrbyLWhVAUBvy6qjEWBvEWUuuYYlauzXAaUseUVARhi9yfiEcw==",
+        "requested": "[18.13.1, )",
+        "resolved": "18.13.1",
+        "contentHash": "LZiKniTUXfQWapRMK4xlt0OR/hb36ear8uzm5dLrw2DJBoWN/WCSTqfg4AQ13V/snroU+zqCxoSMjd+rQdohgA==",
         "dependencies": {
-          "Microsoft.Build.Framework": "[18.12.2]",
+          "Microsoft.Build.Framework": "[18.13.1]",
           "System.Memory": "4.6.3",
           "System.Runtime.CompilerServices.Unsafe": "6.1.2"
         }
@@ -40,18 +40,18 @@
       },
       "Microsoft.Build.Framework": {
         "type": "Transitive",
-        "resolved": "18.12.2",
-        "contentHash": "+sSdqeFtdZKl7AITUkqirWOfrJPrQJ74wHtiwHoVqaGkTrXie5vELQzGxvgF4b4+p0i09t2KrdT3ml8MOIjFzw==",
+        "resolved": "18.13.1",
+        "contentHash": "t5HP+XRk9pQQZGd6yv4AudY8doBhHehBJBz01hr0FC1BY4Qvlx7x+d4zlek4MekfRP2UBC1dvBcg/2/j1KPaIg==",
         "dependencies": {
-          "Microsoft.NET.StringTools": "[18.12.2]",
+          "Microsoft.NET.StringTools": "[18.13.1]",
           "System.Memory": "4.6.3",
           "System.Runtime.CompilerServices.Unsafe": "6.1.2"
         }
       },
       "Microsoft.NET.StringTools": {
         "type": "Transitive",
-        "resolved": "18.12.2",
-        "contentHash": "qw/bBa2GCn4jBm/zCTOxyEGN6xUkd5QeXe119DLMtv+umudhMT1ZT16r/FPz+mqPgQYodaaLVG0CmB/5X8/pqg==",
+        "resolved": "18.13.1",
+        "contentHash": "QzkNG8LuG8p2XF3ZLPIkx70EsPs6GDch3d8MP6AH05nITTfYl7+q+8vUTYcne3reqocVrGfJbG66Zj4Sm/FxeA==",
         "dependencies": {
           "System.Memory": "4.6.3",
           "System.Runtime.CompilerServices.Unsafe": "6.1.2"
